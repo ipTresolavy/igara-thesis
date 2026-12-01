@@ -1,58 +1,39 @@
 'use strict';
 
 const portuguese = {
-  skip: 'Ir para o conteúdo',
-  navigation: 'Navegação principal',
-  navResearch: 'Pesquisa', navMethod: 'Método', navResults: 'Resultados', navMaterials: 'Materiais',
-  heroEyebrow: 'Dissertação de mestrado: modelagem de hardware',
-  heroTitle: 'Da especificação de periféricos a modelos executáveis.',
-  heroDescription: 'O IGARA combina SysML v2 e SystemRDL para gerar modelos em SystemC/TLM e SystemVerilog, além de programas executáveis de verificação.',
-  explore: 'Conheça o método', download: 'Baixe os materiais',
-  noteEyebrow: 'A questão de pesquisa',
-  noteTitle: 'A especificação também pode orientar a implementação?',
-  noteBody: 'O comportamento, os recursos, a interface de registradores e os casos de verificação de um periférico tornam-se entradas de um processo comum de geração.',
-  noteOutput: 'Modelos executáveis', noteLanguages: 'SystemC/TLM e SystemVerilog',
-  researchEyebrow: 'A dissertação', researchTitle: 'Uma especificação que vai além.',
-  researchP1: 'As especificações de periféricos de hardware costumam usar documentos em linguagem natural. Engenheiros interpretam essas descrições e implementam manualmente modelos executáveis, como plataformas virtuais.',
-  researchP2: 'A ambiguidade pode levar a interpretações diferentes da intenção original. Além disso, alterações precisam ser aplicadas de forma consistente à especificação e às suas implementações.',
-  researchP3: 'Este trabalho investiga uma alternativa baseada em modelos: descrições com sintaxe e semântica bem definidas especificam um periférico e permitem gerar artefatos executáveis.',
-  formalTitleLabel: 'Título da dissertação', authorLabel: 'Autor', supervisionLabel: 'Orientadores',
-  methodEyebrow: 'A abordagem', methodTitle: 'Descreva uma vez. Gere em conjunto.',
-  methodIntro: 'Application, Platform e Mapping separam o comportamento do periférico dos recursos que o executam.',
-  openDiagram: 'Abrir o diagrama completo do fluxo de geração',
-  workflowAlt: 'Entradas em SysML v2 e SystemRDL descrevem Behavior, Mapping e Resources. O IGARA gera modelos executáveis e testes. Elementos cinza representam a entrada IP-XACT e a geração de documentação propostas como trabalho futuro.',
-  workflowCaption: 'Fluxo da apresentação da dissertação. Os elementos cinza indicam sugestões de trabalho futuro. Figura original em inglês; selecione-a para abrir o diagrama em tamanho completo.',
-  applicationLabel: 'Application (Comportamento)', applicationTitle: 'Especifique o comportamento do periférico.',
-  applicationBody: 'Descreva comportamento, armazenamento e comunicação com uma biblioteca baseada na Systems Modeling Language (SysML) v2.',
-  platformLabel: 'Platform (Recursos)', platformTitle: 'Descreva recursos e interconexões.',
-  platformBody: 'A Platform fornece os recursos aos quais os elementos da Application são alocados pelo Mapping. O SystemRDL fornece endereços de registradores, campos de bits, permissões de acesso e valores de reinicialização.',
-  generationTitle: 'Gere modelos e verificações executáveis.',
-  generationBody: 'O IGARA interpreta essas descrições e gera modelos SystemC com modelagem em nível de transação (TLM), modelos SystemVerilog, programas de verificação e suporte à compilação. Os modelos SystemC/TLM usam uma biblioteca própria de execução em SystemC para as construções de comportamento.',
-  caseEyebrow: 'O estudo de caso',
-  caseBody: 'O PL011 é um transmissor/receptor assíncrono universal (UART) para comunicação serial assíncrona. O acesso a registradores mapeados em memória, a recepção e a transmissão concorrentes, as filas, as interrupções e a temporização o tornam adequado como estudo de caso.',
-  integrationBody: 'O modelo SystemC/TLM gerado foi integrado à ARMv8 Virtual Platform (AVP64) por meio de um adaptador para a Virtual Components Modeling Library (VCML).',
-  caseTopics: 'Características do estudo de caso', topicRegisters: 'Registradores mapeados em memória', topicConcurrency: 'Comportamento concorrente', topicTiming: 'Temporização', topicVerification: 'Verificação executável',
-  resultsEyebrow: 'Avaliação', resultsTitle: 'Da especificação a um sistema em execução.',
-  resultsIntro: 'Os resultados apresentados correspondem ao estudo de caso do PL011 em SystemC/TLM.',
-  bootLabel: 'Inicializações do Linux que chegaram ao login',
-  bootDetail: 'As medições não estabeleceram uma diferença no tempo de inicialização em relação à implementação manual em VCML.',
-  checksLabel: 'Casos de verificação gerados aprovados',
-  checksDetail: 'A suíte gerada exercitou todos os 275 alvos registrados de cobertura do modelo.',
-  symbolsLabel: 'Menos símbolos lexicais com identificadores normalizados', symbolsValue: '25,3%',
-  symbolsDetail: 'Em onze trechos correspondentes de especificação, em comparação com os respectivos trechos do manual.',
-  metricTitle: 'O significado da métrica de tamanho',
-  metricBody: 'A contagem com identificadores normalizados considera palavras, números e pontuação e divide identificadores compostos em suas subpalavras individuais.',
-  tradeoffTitle: 'O custo de execução',
-  tradeoffBody: 'A implementação SystemC/TLM gerada contém mais código-fonte que a implementação manual em VCML e requer aproximadamente 1,27 vez o tempo de processamento no computador hospedeiro por byte recebido, sob recepção sincronizada.',
-  materialsEyebrow: 'Leia e explore', materialsTitle: 'Materiais do projeto.',
-  materialsIntro: 'Baixe a apresentação, o pôster e o press release. Os documentos estão em inglês.',
-  presentationType: 'Slides', presentationTitle: 'Apresentação da dissertação',
-  presentationDescription: 'A questão de pesquisa, o método de especificação, o fluxo de geração e a avaliação.',
-  posterType: 'Pôster', posterTitle: 'A pesquisa em uma página',
-  posterDescription: 'A motivação, a abordagem, o estudo de caso do PL011 e os principais resultados.',
-  pressType: 'Press release', pressTitle: 'Uma breve introdução ao IGARA',
-  pressDescription: 'Uma visão concisa do projeto e dos resultados demonstrados.',
-  footerDescription: 'Especificação de periféricos de hardware baseada em modelos.', backTop: 'Voltar ao início'
+  "skip": "Ir para o conteúdo",
+  "navigation": "Seções da página",
+  "thesisTitle": "Avaliação de linguagens específicas de domínio para a geração de plataformas virtuais e modelos de simulação",
+  "supervision": "Orientadores:",
+  "introductionTitle": "Introdução",
+  "objectivesTitle": "Objetivos",
+  "solutionTitle": "Solução",
+  "resultsTitle": "Resultados",
+  "introduction1": "As especificações de periféricos de hardware costumam usar documentos em linguagem natural. Engenheiros interpretam essas descrições e implementam manualmente modelos executáveis, como plataformas virtuais.",
+  "introduction2": "Descrições ambíguas podem levar a interpretações diferentes da intenção original. Além disso, alterações na especificação precisam ser aplicadas manualmente e de forma consistente em todos os documentos relacionados para evitar inconsistências.",
+  "introduction3": "A engenharia de sistemas baseada em modelos oferece uma abordagem alternativa de especificação que utiliza modelos com sintaxe e semântica bem definidas. Esta dissertação desenvolve e avalia uma abordagem desse tipo para um periférico de hardware e demonstra a geração de modelos executáveis em SystemC com modelagem em nível de transação (TLM) e em SystemVerilog.",
+  "objectives1": "Desenvolver e avaliar um método de especificação de periféricos de hardware baseado em modelos, utilizando a Systems Modeling Language (SysML) v2 e o SystemRDL.",
+  "objectives2": "Gerar modelos executáveis em SystemC/TLM e SystemVerilog, juntamente com programas de verificação, e avaliar as vantagens e limitações por meio de um estudo de caso de um periférico.",
+  "solution1": "A especificação separa Application (Comportamento), Platform (Recursos) e Mapping (Mapeamento). A Application descreve comportamento, armazenamento e comunicação. A Platform descreve recursos e interconexões. O Mapping aloca os elementos da Application aos recursos da Platform.",
+  "solution2": "O SystemRDL fornece endereços de registradores, campos de bits, permissões de acesso e valores de reinicialização. Os casos de verificação descrevem interações com o periférico e seus resultados esperados.",
+  "solution3": "O IGARA interpreta essas descrições em conjunto e gera modelos executáveis em SystemC/TLM e SystemVerilog, programas executáveis de verificação e suporte à compilação. Os modelos SystemC/TLM utilizam uma biblioteca própria de execução em SystemC para as construções de comportamento.",
+  "solution4": "O fluxo abaixo apresenta essas entradas, descrições e os artefatos gerados.",
+  "openDiagram": "Abrir o diagrama do fluxo de geração em tamanho completo",
+  "workflowAlt": "Entradas em SysML v2 e SystemRDL descrevem Behavior, Mapping e Resources. O IGARA gera modelos executáveis e testes. Os elementos cinza representam a entrada IP-XACT e a geração de documentação propostas como trabalho futuro.",
+  "workflowCaption": "Especificação do periférico e geração de artefatos.",
+  "viewDiagram": "Ver o diagrama em tamanho completo",
+  "results1": "O ARM PrimeCell PL011 é um transmissor/receptor assíncrono universal (UART) para comunicação serial assíncrona. O acesso a registradores mapeados em memória, a recepção e a transmissão concorrentes, as filas, as interrupções e a temporização o tornam adequado como estudo de caso.",
+  "results2": "Seu modelo SystemC/TLM gerado foi integrado à ARMv8 Virtual Platform (AVP64) por meio de um adaptador para a Virtual Components Modeling Library (VCML). Todas as dez execuções de inicialização do Linux chegaram ao prompt de login. As medições não estabeleceram uma diferença no tempo de inicialização em relação à implementação manual em VCML.",
+  "results3": "Todos os 80 casos de verificação gerados foram aprovados e exercitaram todos os 275 alvos registrados de cobertura do modelo. Essas observações abrangem os alvos instrumentados.",
+  "results4": "Em onze trechos correspondentes de especificação, SysML v2 e SystemRDL utilizaram 25,3% menos símbolos lexicais com identificadores normalizados que os respectivos trechos do manual. A normalização de identificadores significa que essa métrica conta palavras, números e pontuação e divide identificadores compostos em suas subpalavras individuais.",
+  "results5": "A implementação SystemC/TLM gerada contém mais código-fonte que a implementação manual em VCML e requer aproximadamente 1,27 vez o tempo de processamento no computador hospedeiro por byte recebido dessa implementação, sob recepção sincronizada.",
+  "results6": "Trabalhos futuros devem melhorar o desempenho da biblioteca de execução e a ordenação pelo tempo efetivo, além de avaliar outros periféricos.",
+  "materialsTitle": "Materiais",
+  "materialsIntro": "Os documentos abaixo estão em inglês.",
+  "posterDownload": "Pôster (PDF)",
+  "pressDownload": "Press release (PDF)",
+  "slidesDownload": "Apresentação (PDF)",
+  "backTop": "Voltar ao início"
 };
 
 const english = {};
@@ -72,14 +53,9 @@ function setLanguage(language, updateUrl = true) {
       const key = node.getAttribute(selector);
       const value = dictionary[key] ?? english[key];
       if (attribute) node.setAttribute(attribute, value);
-      else if (key === 'symbolsValue') {
-        node.textContent = selected === 'pt' ? '25,3' : '25.3';
-        const unit = document.createElement('span');
-        unit.textContent = '%'; node.append(unit);
-      } else node.textContent = value;
+      else node.textContent = value;
     });
   }
-  document.querySelectorAll('[data-portuguese-only]').forEach(node => { node.hidden = selected !== 'pt'; });
   document.querySelectorAll('[data-language]').forEach(button => {
     button.setAttribute('aria-pressed', String(button.dataset.language === selected));
   });
