@@ -34,21 +34,21 @@
     <section class="hero" id="home" aria-labelledby="hero-title">
       <div class="hero-inner">
         <div class="hero-copy">
-          <p class="eyebrow" data-i18n="heroEyebrow">Master’s thesis · Hardware modeling</p>
+          <p class="eyebrow" data-i18n="heroEyebrow">Master’s thesis: hardware modeling</p>
           <h1 id="hero-title" data-i18n="heroTitle">From peripheral specifications to executable models.</h1>
           <p class="hero-description" data-i18n="heroDescription">IGARA brings SysML v2 and SystemRDL together to generate SystemC/TLM and SystemVerilog models, alongside executable verification programs.</p>
           <div class="hero-actions">
             <a class="button button-primary" href="#method" data-i18n="explore">Explore the method</a>
             <a class="button button-secondary" href="#materials" data-i18n="download">Download materials</a>
           </div>
-          <div class="author-line"><span class="author-avatar" aria-hidden="true">IPT</span><div><span class="author-name">Igor Pontes Tresolavy</span><span class="author-affiliation">RWTH Aachen University · 2026</span></div></div>
+          <div class="author-line"><span class="author-avatar" aria-hidden="true">IPT</span><div><span class="author-name">Igor Pontes Tresolavy</span><span class="author-affiliation">RWTH Aachen University, 2026</span></div></div>
         </div>
         <aside class="research-note" aria-labelledby="research-note-title">
           <p class="eyebrow" data-i18n="noteEyebrow">The research question</p>
           <h2 id="research-note-title" data-i18n="noteTitle">Can the specification also drive the implementation?</h2>
           <p data-i18n="noteBody">A peripheral’s behavior, resources, register interface, and verification cases become inputs to a shared generation process.</p>
           <div class="note-languages"><span>SysML v2</span><span>SystemRDL</span></div>
-          <div class="note-output"><span data-i18n="noteOutput">Executable models</span><strong>SystemC/TLM<span aria-hidden="true"> · </span>SystemVerilog</strong></div>
+          <div class="note-output"><span data-i18n="noteOutput">Executable models</span><strong data-i18n="noteLanguages">SystemC/TLM and SystemVerilog</strong></div>
         </aside>
       </div>
     </section>
@@ -67,8 +67,8 @@
         <div class="method-grid">
           <figure class="workflow-figure"><a href="assets/workflow.svg" data-i18n-aria="openDiagram" aria-label="Open the full workflow diagram"><img src="assets/workflow.svg" width="456" height="389" alt="SysML v2 and SystemRDL inputs describe Behavior, Mapping, and Resources. IGARA generates executable models and tests. Gray elements mark future IP-XACT input and documentation generation." data-i18n-alt="workflowAlt"></a><figcaption data-i18n="workflowCaption">The workflow from the thesis presentation. Gray elements indicate suggested future work. Original figure in English; select it to open the full-size diagram.</figcaption></figure>
           <div class="method-details">
-            <article><span class="concept-label" data-i18n="applicationLabel">Application · Behavior</span><h3 data-i18n="applicationTitle">Specify the peripheral’s behavior.</h3><p data-i18n="applicationBody">Describe behavior, storage, and communication using a library based on the Systems Modeling Language (SysML) v2.</p></article>
-            <article><span class="concept-label" data-i18n="platformLabel">Platform · Resources</span><h3 data-i18n="platformTitle">Describe resources and interconnections.</h3><p data-i18n="platformBody">The Platform provides the resources to which Application elements are assigned by the Mapping. SystemRDL supplies register addresses, bitfields, access permissions, and reset values.</p></article>
+            <article><span class="concept-label" data-i18n="applicationLabel">Application (Behavior)</span><h3 data-i18n="applicationTitle">Specify the peripheral’s behavior.</h3><p data-i18n="applicationBody">Describe behavior, storage, and communication using a library based on the Systems Modeling Language (SysML) v2.</p></article>
+            <article><span class="concept-label" data-i18n="platformLabel">Platform (Resources)</span><h3 data-i18n="platformTitle">Describe resources and interconnections.</h3><p data-i18n="platformBody">The Platform provides the resources to which Application elements are assigned by the Mapping. SystemRDL supplies register addresses, bitfields, access permissions, and reset values.</p></article>
             <article><span class="concept-label">IGARA</span><h3 data-i18n="generationTitle">Generate models and executable checks.</h3><p data-i18n="generationBody">IGARA interprets these descriptions and generates SystemC models using transaction-level modeling (TLM), SystemVerilog models, verification programs, and build support. The SystemC/TLM models use a custom SystemC runtime for the behavior constructs.</p></article>
           </div>
         </div>
@@ -98,6 +98,6 @@
       </div>
     </section>
   </main>
-  <footer class="site-footer"><div><a class="wordmark" href="#home">IGARA</a><p>Igor Pontes Tresolavy · 2026</p></div><p data-i18n="footerDescription">Model-based specification of hardware peripherals.</p><a href="#home" data-i18n="backTop">Back to top</a></footer>
+  <footer class="site-footer"><div><a class="wordmark" href="#home">IGARA</a><p>Igor Pontes Tresolavy, 2026</p></div><p data-i18n="footerDescription">Model-based specification of hardware peripherals.</p><a href="#home" data-i18n="backTop">Back to top</a></footer>
 </body>
 </html>
