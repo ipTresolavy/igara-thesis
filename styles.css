@@ -52,6 +52,7 @@ nav { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; padding: 1.2rem 0; mar
 section { margin-top: 2.5rem; }
 section > p { font-family: Charter, Georgia, serif; font-size: 1.15rem; line-height: 1.65; margin: 0 0 1rem; }
 figure { max-width: 30rem; margin: 2rem auto 0; }
+.slide-figure { max-width: none; margin: 2rem 0; }
 figure > a { display: block; }
 figure img { display: block; width: 100%; height: auto; }
 figcaption { color: #465865; font-size: .9rem; line-height: 1.5; margin-top: 1rem; }

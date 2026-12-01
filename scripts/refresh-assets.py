@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Refresh derived website assets from the thesis deliverables; standard library only."""
+"""Refresh derived website assets; slide-figure exports optionally use PyMuPDF."""
 import argparse
 import hashlib
 import json
@@ -13,6 +13,8 @@ parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('--thesis-root', type=Path, required=True)
 parser.add_argument('--pdf-directory', type=Path, required=True,
                     help='Directory holding fresh LibreOffice exports of the three deliverables.')
+parser.add_argument('--slides-pdf', type=Path,
+                    help='Also refresh slide figures from this presentation PDF using the recorded crops (requires PyMuPDF).')
 args = parser.parse_args()
 site = Path(__file__).resolve().parents[1]
 assets = site / 'assets'
@@ -38,12 +40,37 @@ pdfs = {'Banner_IGARA_SystemC_EN.pdf': 'poster.pdf',
 for original, destination in pdfs.items():
     shutil.copyfile(args.pdf_directory / original, assets / 'downloads' / destination)
 
+provenance_path = assets / 'provenance.json'
+provenance = json.loads(provenance_path.read_text()) if provenance_path.exists() else {}
+if args.slides_pdf:
+    try:
+        import fitz
+    except ImportError:
+        raise SystemExit('Refreshing slide figures requires PyMuPDF: python3 -m pip install PyMuPDF')
+    recipes = provenance.get('slide_figures', [])
+    if not recipes:
+        raise SystemExit('No slide-figure crop recipes are recorded in assets/provenance.json.')
+    with fitz.open(args.slides_pdf) as presentation:
+        for recipe in recipes:
+            clip = fitz.Rect(*(value * 72 / 2.54 for value in recipe['crop_cm']))
+            with fitz.open() as figure:
+                page = figure.new_page(width=clip.width, height=clip.height)
+                page.show_pdf_page(page.rect, presentation, recipe['slide'] - 1, clip=clip)
+                target = site / recipe['asset']
+                target.parent.mkdir(parents=True, exist_ok=True)
+                target.write_bytes(page.get_svg_image(text_as_path=True).encode())
+                recipe['sha256'] = hashlib.sha256(target.read_bytes()).hexdigest()
+                recipe['width'], recipe['height'] = round(clip.width), round(clip.height)
+    provenance['slide_figures_pdf_sha256'] = hashlib.sha256(args.slides_pdf.read_bytes()).hexdigest()
+
 manifest = {}
-for path in sorted([assets / 'workflow.svg', *list((assets / 'downloads').glob('*.pdf'))]):
+for path in sorted([assets / 'workflow.svg', *list((assets / 'downloads').glob('*.pdf')),
+                    *list((assets / 'figures').glob('*.svg'))]):
     manifest[str(path.relative_to(site))] = hashlib.sha256(path.read_bytes()).hexdigest()
-(assets / 'provenance.json').write_text(json.dumps({
+provenance.update({
     'workflow_source': 'writing/slides/final.odp, slide 11; exact SVG embedded in the banner',
     'downloads_source': 'Current LibreOffice PDF exports of writing/tcc documents and writing/slides/final.odp',
     'sha256': manifest,
-}, indent=2) + '\n')
-print('Refreshed workflow, three PDFs, and provenance.json.')
+})
+provenance_path.write_text(json.dumps(provenance, indent=2) + '\n')
+print('Refreshed workflow, PDFs, provenance, and any requested slide figures.')

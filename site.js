@@ -33,7 +33,15 @@ const portuguese = {
   "posterDownload": "Pôster (PDF)",
   "pressDownload": "Press release (PDF)",
   "slidesDownload": "Apresentação (PDF)",
-  "backTop": "Voltar ao início"
+  "backTop": "Voltar ao início",
+  "openFigure": "Abrir a figura em tamanho completo",
+  "viewFigure": "Ver a figura em tamanho completo",
+  "runtimeAlt": "Exemplo de um modelo SystemC/TLM gerado. Instâncias de componentes contêm filas, temporizadores, registradores e fragmentos de máquinas de estados com programas, registrados em uma única PSM coordenada e escalonada pelo núcleo do SystemC.",
+  "runtimeCaption": "Uma possível organização da biblioteca de execução de um modelo SystemC/TLM gerado. PSM: program-state machine.",
+  "sizeAlt": "Tamanho agregado da especificação baseada em modelos em relação aos trechos correspondentes do manual de referência técnica: bytes UTF-8, 72,0%; símbolos lexicais, 63,3%; símbolos lexicais com identificadores normalizados, 74,7%. Cada métrica do manual corresponde a 100%.",
+  "sizeCaption": "Tamanho agregado da especificação baseada em modelos em relação aos trechos correspondentes do manual de referência técnica (TRM), com cada métrica do manual fixada em 100%.",
+  "costAlt": "Mediana do tempo de processamento no computador hospedeiro por byte recebido sob recepção sincronizada: VCML manual, 1031,2 nanossegundos por byte; modelo IGARA gerado em SystemC/TLM, 1316,3 nanossegundos por byte.",
+  "costCaption": "Mediana do tempo de processamento no computador hospedeiro por byte recebido sob recepção sincronizada de um byte por vez, em nanossegundos por byte, para as implementações manual em VCML e gerada pelo IGARA em SystemC/TLM."
 };
 
 const english = {};

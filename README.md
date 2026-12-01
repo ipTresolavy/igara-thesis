@@ -49,6 +49,9 @@ Official instructions:
 - `styles.css`: colors, spacing, responsive layouts, typography.
 - `assets/workflow.svg`: the exact workflow embedded in the banner, originally
   exported from `writing/slides/final.odp`, slide 11. It includes **Executable Models**.
+- `assets/figures/`: exact vector crops of the runtime diagram (slide 27), specification-size
+  graph (slide 17), and reception-cost graph (slide 18). Captions and image descriptions
+  are translated; the original figure labels remain in English.
 - `assets/downloads/`: the presentation, poster, and press release, all in English.
 - `assets/fonts/`: fonts and their redistribution licenses.
 
@@ -76,3 +79,9 @@ their SHA-256 digests in `assets/provenance.json`. It does not alter source docu
 SystemC/TLM evaluation results and the broader generation capability are described
 separately; adding SystemVerilog generation does not change the scope of the
 reported Linux-boot and performance measurements.
+
+To also refresh the three figures from the presentation, install `PyMuPDF` in your
+Python environment and add `--slides-pdf /absolute/path/to/exported-pdfs/final.pdf`
+to the command above. Their slide numbers, crop boundaries, and file digests are
+recorded in `assets/provenance.json`. This preserves the original plot data and
+artwork while omitting slide headings and footers from the displayed crops.

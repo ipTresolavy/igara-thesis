@@ -71,6 +71,11 @@
         <figcaption><span data-i18n="workflowCaption">Peripheral specification and artifact generation.</span> <a href="assets/workflow.svg" data-i18n="viewDiagram">View full-size diagram</a></figcaption>
       </figure>
 
+      <figure class="slide-figure">
+        <a href="assets/figures/runtime-organization.svg" aria-label="Open the full-size figure" data-i18n-aria="openFigure"><img src="assets/figures/runtime-organization.svg" width="899" height="377" loading="lazy" decoding="async" alt="Illustrative generated SystemC/TLM model. Component instances contain queues, timers, registers, and program-state-machine fragments registered in a single coordinated PSM scheduled by the SystemC kernel." data-i18n-alt="runtimeAlt"></a>
+        <figcaption><span data-i18n="runtimeCaption">One possible runtime organization of a generated SystemC/TLM model. PSM: program-state machine.</span> <a href="assets/figures/runtime-organization.svg" data-i18n="viewFigure">View full-size figure</a></figcaption>
+      </figure>
+
     </section>
 
     <section id="results" aria-labelledby="results-title">
@@ -84,7 +89,17 @@
 
       <p data-i18n="results4">Across eleven matched specification snippets, SysML v2 and SystemRDL used 25.3% fewer identifier-normalized lexical symbols than the corresponding manual excerpts. Identifier-normalized means this metric counts words, numbers, and punctuation, and splits compound identifiers into their individual subwords.</p>
 
+      <figure class="slide-figure">
+        <a href="assets/figures/specification-size.svg" aria-label="Open the full-size figure" data-i18n-aria="openFigure"><img src="assets/figures/specification-size.svg" width="870" height="258" loading="lazy" decoding="async" alt="Aggregate model-based specification size relative to matched technical-reference-manual excerpts: UTF-8 bytes 72.0%, lexical symbols 63.3%, and identifier-normalized lexical symbols 74.7%. Each manual metric is set to 100%." data-i18n-alt="sizeAlt"></a>
+        <figcaption><span data-i18n="sizeCaption">Aggregate size of the model-based specification relative to the matched technical reference manual (TRM) excerpts, with each manual metric set to 100%.</span> <a href="assets/figures/specification-size.svg" data-i18n="viewFigure">View full-size figure</a></figcaption>
+      </figure>
+
       <p data-i18n="results5">The generated SystemC/TLM implementation contains more source code than the handwritten VCML implementation and requires approximately 1.27 times its host time per received byte under synchronized reception.</p>
+
+      <figure class="slide-figure">
+        <a href="assets/figures/reception-host-cost.svg" aria-label="Open the full-size figure" data-i18n-aria="openFigure"><img src="assets/figures/reception-host-cost.svg" width="843" height="258" loading="lazy" decoding="async" alt="Median host time per received byte under synchronized reception: handwritten VCML 1031.2 nanoseconds per byte; generated IGARA SystemC/TLM model 1316.3 nanoseconds per byte." data-i18n-alt="costAlt"></a>
+        <figcaption><span data-i18n="costCaption">Median host time per received byte under synchronized single-byte reception, in nanoseconds per byte, for the handwritten VCML and generated IGARA SystemC/TLM implementations.</span> <a href="assets/figures/reception-host-cost.svg" data-i18n="viewFigure">View full-size figure</a></figcaption>
+      </figure>
 
       <p data-i18n="results6">Future work should improve runtime performance and effective-time ordering, and evaluate additional peripherals.</p>
 
