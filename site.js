@@ -52,7 +52,6 @@ const portuguese = {
   posterDescription: 'A motivação, a abordagem, o estudo de caso do PL011 e os principais resultados.',
   pressType: 'Press release', pressTitle: 'Uma breve introdução ao IGARA',
   pressDescription: 'Uma visão concisa do projeto e dos resultados demonstrados.',
-  repository: 'Repositório da implementação', repositoryNote: ' — o acesso ao repositório é restrito no momento.',
   footerDescription: 'Especificação de periféricos de hardware baseada em modelos.', backTop: 'Voltar ao início'
 };
 

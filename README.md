@@ -54,8 +54,7 @@ Official instructions:
 
 The full thesis manuscript is not included: `writing/latex_project/FINAL/` currently
 contains no final thesis PDF. Add a download link once the intended final manuscript
-is ready to publish. The implementation repository link is labeled as restricted
-because its GitHub visibility is currently private.
+is ready to publish.
 
 ## Refresh generated assets from the thesis repository
 
