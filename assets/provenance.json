@@ -1,0 +1,10 @@
+{
+  "workflow_source": "writing/slides/final.odp, slide 11; exact SVG embedded in the banner",
+  "downloads_source": "Current LibreOffice PDF exports of writing/tcc documents and writing/slides/final.odp",
+  "sha256": {
+    "assets/downloads/poster.pdf": "b2c96ac5e9888c86a7e5f05e88b6fc6c9252d86af24e1c586134f66831bde9e3",
+    "assets/downloads/presentation.pdf": "c92fd5de96a2d69209acef58643f7a7f61f86c3ab7f58d9f816f0cab324a39a4",
+    "assets/downloads/press-release.pdf": "d7d1ed9144f2601298c38f4639721d9dccfd3aebe334ecbb3e4c294a75459701",
+    "assets/workflow.svg": "a558f5f4c7b0bb9c470ca52478ce8c4834f2b4fe493fb5b7c508c093ebb6a75e"
+  }
+}

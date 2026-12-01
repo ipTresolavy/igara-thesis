@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#073a5a">
+  <meta name="description" content="IGARA: model-based hardware peripheral specification with SysML v2 and SystemRDL, generating SystemC/TLM and SystemVerilog models. A thesis by Igor Pontes Tresolavy.">
+  <title>IGARA — Igor Pontes Tresolavy</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="alternate" hreflang="en" href="./?lang=en">
+  <link rel="alternate" hreflang="pt-BR" href="./?lang=pt">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="#home" aria-label="IGARA home">IGARA<span class="wordmark-rule" aria-hidden="true"></span></a>
+      <nav aria-label="Main navigation" data-i18n-aria="navigation">
+        <a href="#research" data-i18n="navResearch">Research</a>
+        <a href="#method" data-i18n="navMethod">Method</a>
+        <a href="#results" data-i18n="navResults">Results</a>
+        <a href="#materials" data-i18n="navMaterials">Materials</a>
+      </nav>
+      <div class="language-switch" role="group" aria-label="Language / Idioma">
+        <button type="button" data-language="en" aria-pressed="true" lang="en">EN<span class="sr-only"> — English</span></button>
+        <button type="button" data-language="pt" aria-pressed="false" lang="pt-BR">PT<span class="sr-only"> — Português</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="heroEyebrow">Master’s thesis · Hardware modeling</p>
+          <h1 id="hero-title" data-i18n="heroTitle">From peripheral specifications to executable models.</h1>
+          <p class="hero-description" data-i18n="heroDescription">IGARA brings SysML v2 and SystemRDL together to generate SystemC/TLM and SystemVerilog models, alongside executable verification programs.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#method" data-i18n="explore">Explore the method</a>
+            <a class="button button-secondary" href="#materials" data-i18n="download">Download materials</a>
+          </div>
+          <div class="author-line"><span class="author-avatar" aria-hidden="true">IPT</span><div><span class="author-name">Igor Pontes Tresolavy</span><span class="author-affiliation">RWTH Aachen University · 2026</span></div></div>
+        </div>
+        <aside class="research-note" aria-labelledby="research-note-title">
+          <p class="eyebrow" data-i18n="noteEyebrow">The research question</p>
+          <h2 id="research-note-title" data-i18n="noteTitle">Can the specification also drive the implementation?</h2>
+          <p data-i18n="noteBody">A peripheral’s behavior, resources, register interface, and verification cases become inputs to a shared generation process.</p>
+          <div class="note-languages"><span>SysML v2</span><span>SystemRDL</span></div>
+          <div class="note-output"><span data-i18n="noteOutput">Executable models</span><strong>SystemC/TLM<span aria-hidden="true"> · </span>SystemVerilog</strong></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section research-section" id="research" aria-labelledby="research-title">
+      <div class="section-heading"><p class="eyebrow" data-i18n="researchEyebrow">The thesis</p><h2 id="research-title" data-i18n="researchTitle">A specification that does more.</h2></div>
+      <div class="research-grid">
+        <div class="prose"><p data-i18n="researchP1">Hardware peripheral specifications commonly use natural-language documents. Engineers interpret these descriptions and manually implement executable models, such as virtual platforms.</p><p data-i18n="researchP2">Ambiguity can lead to interpretations that differ from the original intent. Changes must also be applied consistently across the specification and its implementations.</p><p data-i18n="researchP3">This work investigates a model-based alternative: models with well-defined syntax and semantics describe a peripheral and support the generation of executable artifacts.</p></div>
+        <div class="thesis-record"><p class="small-label" data-i18n="formalTitleLabel">Thesis title</p><h3 lang="en">Evaluation of Domain-Specific Languages for Generation of Virtual Platforms and Simulation Models</h3><p class="translated-title" lang="pt-BR" data-portuguese-only hidden>Avaliação de linguagens específicas de domínio para a geração de plataformas virtuais e modelos de simulação</p><dl><div><dt data-i18n="authorLabel">Author</dt><dd>Igor Pontes Tresolavy</dd></div><div><dt data-i18n="supervisionLabel">Supervision</dt><dd>Lukas Jünger<br>Chiara Ghinami<br>Prof. Bruno Albertini</dd></div></dl></div>
+      </div>
+    </section>
+
+    <section class="method-section" id="method" aria-labelledby="method-title">
+      <div class="section">
+        <div class="section-heading"><p class="eyebrow" data-i18n="methodEyebrow">The approach</p><h2 id="method-title" data-i18n="methodTitle">Describe once. Generate together.</h2><p class="section-intro" data-i18n="methodIntro">Application, Platform, and Mapping separate what the peripheral does from the resources that execute it.</p></div>
+        <div class="method-grid">
+          <figure class="workflow-figure"><a href="assets/workflow.svg" data-i18n-aria="openDiagram" aria-label="Open the full workflow diagram"><img src="assets/workflow.svg" width="456" height="389" alt="SysML v2 and SystemRDL inputs describe Behavior, Mapping, and Resources. IGARA generates executable models and tests. Gray elements mark future IP-XACT input and documentation generation." data-i18n-alt="workflowAlt"></a><figcaption data-i18n="workflowCaption">The workflow from the thesis presentation. Gray elements indicate suggested future work. Original figure in English; select it to open the full-size diagram.</figcaption></figure>
+          <div class="method-details">
+            <article><span class="concept-label" data-i18n="applicationLabel">Application · Behavior</span><h3 data-i18n="applicationTitle">Specify the peripheral’s behavior.</h3><p data-i18n="applicationBody">Describe behavior, storage, and communication using a library based on the Systems Modeling Language (SysML) v2.</p></article>
+            <article><span class="concept-label" data-i18n="platformLabel">Platform · Resources</span><h3 data-i18n="platformTitle">Describe resources and interconnections.</h3><p data-i18n="platformBody">The Platform provides the resources to which Application elements are assigned by the Mapping. SystemRDL supplies register addresses, bitfields, access permissions, and reset values.</p></article>
+            <article><span class="concept-label">IGARA</span><h3 data-i18n="generationTitle">Generate models and executable checks.</h3><p data-i18n="generationBody">IGARA interprets these descriptions and generates SystemC models using transaction-level modeling (TLM), SystemVerilog models, verification programs, and build support. The SystemC/TLM models use a custom SystemC runtime for the behavior constructs.</p></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section case-section" aria-labelledby="case-title">
+      <p class="eyebrow" data-i18n="caseEyebrow">The case study</p>
+      <div class="case-grid"><h2 id="case-title">ARM PrimeCell<br><span>PL011 UART</span></h2><div class="prose"><p data-i18n="caseBody">The PL011 is a universal asynchronous receiver/transmitter (UART) for asynchronous serial communication. Register access mapped to memory, concurrent reception and transmission, queues, interrupts, and timing make it a suitable case study.</p><p data-i18n="integrationBody">The generated SystemC/TLM model was integrated into the ARMv8 Virtual Platform (AVP64) through a Virtual Components Modeling Library (VCML) wrapper.</p></div></div>
+      <div class="case-topics" aria-label="Case-study characteristics" data-i18n-aria="caseTopics"><span data-i18n="topicRegisters">Memory-mapped registers</span><span data-i18n="topicConcurrency">Concurrent behavior</span><span data-i18n="topicTiming">Timing</span><span data-i18n="topicVerification">Executable verification</span></div>
+    </section>
+
+    <section class="results-section" id="results" aria-labelledby="results-title">
+      <div class="section">
+        <div class="section-heading"><p class="eyebrow" data-i18n="resultsEyebrow">Evaluation</p><h2 id="results-title" data-i18n="resultsTitle">From a specification to a running system.</h2><p class="section-intro" data-i18n="resultsIntro">These reported results concern the PL011 SystemC/TLM case study.</p></div>
+        <div class="results-grid"><article><h3 class="metric-label" data-i18n="bootLabel">Linux boot runs reaching login</h3><p class="metric-value">10<span>/10</span></p><p data-i18n="bootDetail">The measurements did not establish a boot-time difference from the handwritten VCML implementation.</p></article><article><h3 class="metric-label" data-i18n="checksLabel">Generated verification cases passing</h3><p class="metric-value">80<span>/80</span></p><p data-i18n="checksDetail">All 275 registered model-coverage targets were exercised by the generated suite.</p></article><article><h3 class="metric-label" data-i18n="symbolsLabel">Fewer identifier-normalized lexical symbols</h3><p class="metric-value" data-i18n="symbolsValue">25.3<span>%</span></p><p data-i18n="symbolsDetail">Across eleven matched specification snippets, compared with the corresponding manual excerpts.</p></article></div>
+        <div class="evaluation-notes"><div><h3 data-i18n="metricTitle">What the size metric means</h3><p data-i18n="metricBody">Identifier-normalized counts words, numbers, and punctuation, and splits compound identifiers into their individual subwords.</p></div><div><h3 data-i18n="tradeoffTitle">The execution tradeoff</h3><p data-i18n="tradeoffBody">The generated SystemC/TLM implementation contains more source code than the handwritten VCML implementation and requires approximately 1.27 times its host time per received byte under synchronized reception.</p></div></div>
+      </div>
+    </section>
+
+    <section class="section materials-section" id="materials" aria-labelledby="materials-title">
+      <div class="section-heading"><p class="eyebrow" data-i18n="materialsEyebrow">Read & explore</p><h2 id="materials-title" data-i18n="materialsTitle">Project materials.</h2><p class="section-intro" data-i18n="materialsIntro">Download the presentation, poster, and press release. Documents are in English.</p></div>
+      <div class="download-list">
+        <a class="download-row" href="assets/downloads/presentation.pdf" download><div><span class="small-label" data-i18n="presentationType">Slides</span><h3 data-i18n="presentationTitle">Thesis presentation</h3><p data-i18n="presentationDescription">The research question, specification method, workflow, and evaluation.</p></div><span class="file-label">PDF</span></a>
+        <a class="download-row" href="assets/downloads/poster.pdf" download><div><span class="small-label" data-i18n="posterType">Poster</span><h3 data-i18n="posterTitle">Research at a glance</h3><p data-i18n="posterDescription">The motivation, approach, PL011 case study, and main results on one page.</p></div><span class="file-label">PDF</span></a>
+        <a class="download-row" href="assets/downloads/press-release.pdf" download><div><span class="small-label" data-i18n="pressType">Press release</span><h3 data-i18n="pressTitle">A short introduction to IGARA</h3><p data-i18n="pressDescription">A concise overview of the project and its demonstrated results.</p></div><span class="file-label">PDF</span></a>
+      </div>
+      <p class="repository-note"><a href="https://github.com/ipTresolavy/sysml-v2-to-SystemVerilog" data-i18n="repository">Implementation repository</a><span data-i18n="repositoryNote"> — repository access is currently restricted.</span></p>
+    </section>
+  </main>
+  <footer class="site-footer"><div><a class="wordmark" href="#home">IGARA</a><p>Igor Pontes Tresolavy · 2026</p></div><p data-i18n="footerDescription">Model-based specification of hardware peripherals.</p><a href="#home" data-i18n="backTop">Back to top</a></footer>
+</body>
+</html>
